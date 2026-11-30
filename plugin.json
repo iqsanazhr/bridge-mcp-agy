@@ -1,0 +1,21 @@
+{
+  "name": "bridge-mcp-agy",
+  "displayName": "Bridge MCP AGY (Gemini Web Omni-Bridge)",
+  "version": "1.0.0",
+  "description": "Full 1:1 Antigravity (AGY) Omni-Bridge for Google Gemini Web. Gives Gemini Web complete access to local Windows files, PowerShell terminal, background processes, all AGY skills, installed plugins, and dynamic MCP proxy calls via a single /mcp endpoint.",
+  "logo": "https://www.gstatic.com/images/branding/productlogos/gemini_2026/v1/web-96dp/logo_gemini_2026_color_2x_web_96dp.png",
+  "suggestedPrompts": [
+    "Aktifkan /bridge-mcp-agy untuk menghubungkan Gemini Web ke laptop ini",
+    "Cek status apakah bridge-mcp-agy masih aktif"
+  ],
+  "author": {
+    "name": "Antigravity User"
+  },
+  "keywords": [
+    "gemini-web",
+    "mcp-bridge",
+    "omni-bridge",
+    "antigravity",
+    "ngrok"
+  ]
+}
