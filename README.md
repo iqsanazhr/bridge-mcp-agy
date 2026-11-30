@@ -1,7 +1,16 @@
-# Bridge MCP AGY (`agy-omni`)
-
-Full 1:1 **Antigravity (AGY) Omni-Bridge** plugin for **Google Gemini Web**.  
-Gives Gemini Web complete access to local Windows files, PowerShell terminal, background processes, all AGY skills (`SKILL.md`), installed plugins (`AGENTS.md`), and dynamic MCP proxy calls via a single `/mcp` endpoint.
+<div align="center">
+  <img src="https://www.gstatic.com/images/branding/productlogos/gemini_2026/v1/web-96dp/logo_gemini_2026_color_2x_web_96dp.png" alt="Gemini Logo" width="110" />
+  <h1>Bridge MCP AGY (<code>agy-omni</code>)</h1>
+  <p>
+    <strong>Plugin MCP resmi &amp; mandiri untuk menghubungkan Google Gemini Web secara 1:1 dengan AI Agent Google Antigravity (AGY) di laptop Windows lokal melalui satu endpoint <code>/mcp</code>.</strong>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Platform Windows 10/11" />
+    <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
+    <img src="https://img.shields.io/badge/Protocol-MCP%20Server-10B981?style=flat-square" alt="Protocol MCP Server" />
+    <img src="https://img.shields.io/badge/Target-Gemini%20Web-8E75B2?style=flat-square&logo=google-gemini&logoColor=white" alt="Target Gemini Web" />
+  </p>
+</div>
 
 ---
 
@@ -16,9 +25,9 @@ Gives Gemini Web complete access to local Windows files, PowerShell terminal, ba
 
 ## 📦 Installation (Antigravity Plugin)
 
-1. Clone or copy this repository into your Antigravity global plugins directory:
+1. Clone this repository into your Antigravity global plugins directory:
    ```powershell
-   git clone https://github.com/<your-username>/bridge-mcp-agy.git "$env:USERPROFILE\.gemini\config\plugins\bridge-mcp-agy"
+   git clone https://github.com/iqsanazhr/bridge-mcp-agy.git "$env:USERPROFILE\.gemini\config\plugins\bridge-mcp-agy"
    ```
 2. Reload or open **Customizations > Plugins** in Antigravity.
 
