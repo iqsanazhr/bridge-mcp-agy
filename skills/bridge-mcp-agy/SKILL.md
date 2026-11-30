@@ -41,7 +41,7 @@ Saat menerima tugas dari pengguna di Gemini Web, ikuti alur kerja baku Antigravi
 
 ---
 
-## 📋 Katalog Alat `agy-omni` MCP (17 Tools)
+## 📋 Katalog Alat `agy-omni` MCP (28 Tools)
 
 ### 1. Workspace & File (1:1 AGY)
 - `agy_list_dir`: Mendaftar isi direktori lokal.
@@ -66,3 +66,15 @@ Saat menerima tugas dari pengguna di Gemini Web, ikuti alur kerja baku Antigravi
 - `agy_list_mcp_servers`: Mendaftar semua server MCP dari `mcp_config.json` & plugin.
 - `agy_mcp_list_tools`: Menginspeksi daftar tool dari server MCP lokal mana pun.
 - `agy_mcp_call_tool`: Memanggil tool apa pun di server MCP lokal mana pun secara dinamis.
+- `agy_mcp_list_resources`: Mendaftar *resources* dari server MCP lokal mana pun.
+- `agy_mcp_read_resource`: Membaca isi *resource* URI dari server MCP lokal.
+
+### 5. AGY Memory, Transcripts & Utilities
+- `agy_list_memory`: Mendaftar percakapan terbaru di `brain/` beserta artifact dan `knowledge/`.
+- `agy_search_memory`: Mencari kata kunci di seluruh file memori (`brain/` & `knowledge/`).
+- `agy_read_transcript`: Membaca N entri terakhir dari `transcript.jsonl` percakapan AGY.
+- `agy_list_plugin_accounts`: Mengecek status konfigurasi kredensial (`.env`) plugin terpasang.
+- `agy_fetch_url`: Mengambil respons teks/JSON dari endpoint `localhost` maupun URL HTTP/HTTPS.
+- `agy_get_clipboard` & `agy_set_clipboard`: Membaca dan menyalin teks ke clipboard Windows.
+- `agy_system_info`: Menampilkan info OS, versi Python/Node/Git, dan sisa ruang disk.
+- `agy_write_scratch`: Menulis file sementara langsung ke `~/.gemini/antigravity/scratch/`.
